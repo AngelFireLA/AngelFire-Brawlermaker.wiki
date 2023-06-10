@@ -442,3 +442,42 @@ Here are the spread values set for every brawler's super :
 - surge : 0
 - colette : 0
 
+### Number of projectiles :
+Here are the number of projectiles for every brawler's super :
+- shelly : 9
+- colt : 1
+- bull : 0
+- brock : 1
+- rico : 1
+- barley : 1
+- nita : 1
+- dynamike : 1
+- el_primo : 0
+- mortis : 1
+- crow : 0
+- poco : 3
+- bo : 1
+- piper : 0
+- pam : 1
+- tara : 1
+- darryl : 0
+- penny : 1
+- frank : 4
+- tick : 1
+- leon : 0
+- rosa : 0
+- sandy : 1
+- carl : 0
+- bibi : 0
+- eight_bit : 1
+- piper : 7
+- bea : 7
+- emz : 0
+- mister_p : 1
+- max : 0
+- jacky : 0
+- gale : 5
+- nani : 1
+- sprout : 1
+- surge : 0
+- colette : 0

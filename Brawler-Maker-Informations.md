@@ -93,7 +93,7 @@ This is where you will configure your brawler's main attack
 
 Here are the different parameters : 
 
-# Attack range : 
+### Attack range : 
 This is the range of your attack, it's unit is "approximately 1/3 of a tile"
 There isn't limits for this value but beware of crashes.
 If you need comparison values, here is every range for every brawler's main attack (not super) : 
@@ -135,7 +135,7 @@ If you need comparison values, here is every range for every brawler's main atta
 - surge : 20
 - colette : 26
 
-# Spread
+### Spread
 Spread is how wide is your attack, it goes from 0 to 359
 If you need reference values, here are every spread value for every brawler's main attack (not super) : 
 - shelly : 60
@@ -176,4 +176,269 @@ If you need reference values, here are every spread value for every brawler's ma
 - surge : 0
 - colette : 0
 
+### Number of projectiles : 
+How many projectiles do you want to be shot at once in one ammo.
+The number of projectile is between 0 and 20 to avoid crashes
+If value isn't a number, it will be defaulted to 1
+If you need reference numbers : 
+- shelly : 5
+- colt : 1
+- bull : 5
+- brock : 1
+- rico : 1
+- barley : 1
+- nita : 1
+- dynamike : 2
+- el_primo : 1
+- mortis : 0
+- crow : 3
+- poco : 4
+- bo : 1
+- piper : 1
+- pam : 1
+- tara : 3
+- darryl : 5
+- penny : 1
+- frank : 4
+- tick : 1
+- leon : 1
+- rosa : 3
+- carl : 1
+- bibi : 1
+- eight_bit : 1
+- sandy : 3
+- piper : 1
+- bea : 1
+- emz : 5
+- mister_p : 1
+- max : 1
+- jacky : 0
+- gale : 6
+- nani : 3
+- sprout : 1
+- surge : 1
+- colette : 1
+
+### Number of ammo : 
+Number of ammo do you want your brawler to have.
+The number of ammo is between 1 and 4 to avoid crashing.
+If the value isn't a number, it will default to 3.
+
+### From what brawler do you want the projectile : 
+You need to enter the name of the brawler you want the projectile from (as of when I'm writing this, custom projectiles aren't available)
+The name must be from the list of brawlers at the start of this page.
+If the value isn't part of the list, it will default to shelly.
+
+### Reload Time : 
+How much time does your brawler take to reload a single ammo, it's in milliseconds (ms) so 1000 ms = 1 second
+The reload time is between 1 ms and 4999 ms to avoid crashing.
+(carl is 0 ms but he's special)
+If the value isn't a number, it will default to 1000 ms.
+Here are reference values from all the brawlers : 
+- shelly : 1500
+- colt : 1600
+- bull : 1600
+- brock : 2100
+- rico : 1200
+- barley : 2000
+- nita : 1250
+- dynamike : 1700
+- el_primo : 800
+- mortis : 2400
+- crow : 1400
+- poco : 1600
+- bo : 1700
+- piper : 2300
+- pam : 1300
+- tara : 2000
+- darryl : 1800
+- penny : 2000
+- frank : 800
+- tick : 2200
+- leon : 1900
+- rosa : 1000
+- carl : 0
+- bibi : 800
+- eight_bit : 1500
+- sandy : 1800
+- piper : 900
+- bea : 900
+- emz : 2100
+- mister_p : 1600
+- max : 1300
+- jacky : 1800
+- gale : 1400
+- nani : 1800
+- sprout : 1700
+- surge : 2000
+- colette : 1800
+
+### Damage 
+This is the number of damage you want each projectile to do.
+The values are for a brawler at Level 1
+The damage value is between 0 and 10000 to avoid crashing.
+If the value isn't a number, it will default to 1000
+Here are reference values from other brawlers : 
+- shelly : 300
+- colt : 320
+- bull : 400
+- brock : 1100
+- rico : 320
+- barley : 680
+- nita : 800
+- dynamike : 800
+- el_primo : 360
+- mortis : 900
+- crow : 320
+- poco : 700
+- bo : 520
+- piper : 1520
+- pam : 260
+- tara : 460
+- darryl : 240
+- penny : 900
+- frank : 1200
+- tick : 680
+- leon : 460
+- rosa : 460
+- carl : 660
+- bibi : 1300
+- eight_bit : 320
+- sandy : 920
+- piper : 800
+- bea : 800
+- emz : 500
+- mister_p : 700
+- max : 320
+- jacky : 0
+- gale : 280
+- nani : 700
+- sprout : 940
+- surge : 1120
+- colette : 1000
+
+# Super: 
+This is where you will configure your brawler's super.
+The values' meaning are the same as the main attack, here you will only find reference values for the super of the different brawlers.
+
+### Damage References : 
+Here are the damage values set for every brawler's super (as a reminder, if the super has multiple projectiles, damage may be only per projectile)
+Here are the reference values : 
+- shelly : 320
+- colt : 320
+- bull : 800
+- brock : 1040
+- rico : 320
+- barley : 680
+- nita : 0
+- dynamike : 2200
+- el_primo : 800
+- mortis : 900
+- crow : 320
+- poco : 2100
+- bo : 1440
+- piper : 900
+- pam : 0
+- tara : 800
+- darryl : 400
+- penny : 0
+- frank : 1200
+- tick : 0
+- leon : 0
+- rosa : 0
+- sandy : 0
+- carl : 420
+- bibi : 900
+- eight_bit : 0
+- piper : 100
+- bea : 100
+- emz : 200
+- mister_p : 0
+- max : 0
+- jacky : 0
+- gale : 100
+- nani : 2000
+- sprout : 0
+- surge : 1000
+- colette : 1000
+
+### Super range reference values : 
+Here are the range values set for every brawler's super :
+- shelly : 23
+- colt : 33
+- bull : 33
+- brock : 25
+- rico : 40
+- barley : 28
+- nita : 15
+- dynamike : 22
+- el_primo : 27
+- mortis : 30
+- crow : 26
+- poco : 28
+- bo : 26
+- piper : 26
+- pam : 15
+- tara : 20
+- darryl : 21
+- penny : 15
+- frank : 21
+- tick : 10
+- leon : 0
+- rosa : 0
+- sandy : 22
+- carl : 7
+- bibi : 120
+- eight_bit : 15
+- piper : 27
+- bea : 27
+- emz : 0
+- mister_p : 15
+- max : 0
+- jacky : 0
+- gale : 30
+- nani : 10
+- sprout : 23
+- surge : 0
+- colette : 33
+
+### Spread reference values : 
+Here are the spread values set for every brawler's super :
+- shelly : 100
+- colt : 0
+- bull : 0
+- brock : 160
+- rico : 20
+- barley : 75
+- nita : 0
+- dynamike : 0
+- el_primo : 0
+- mortis : 0
+- crow : 0
+- poco : 130
+- bo : 0
+- piper : 0
+- pam : 0
+- tara : 0
+- darryl : 0
+- penny : 0
+- frank : 130
+- tick : 0
+- leon : 0
+- rosa : 0
+- sandy : 0
+- carl : 0
+- bibi : 0
+- eight_bit : 0
+- piper : 30
+- bea : 30
+- emz : 0
+- mister_p : 0
+- max : 0
+- jacky : 0
+- gale : 0
+- nani : 0
+- sprout : 0
+- surge : 0
+- colette : 0
 

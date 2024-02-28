@@ -1,5 +1,5 @@
 Here are all the brawler's codename associated with their in game name, Credit to [u/Error_Playzz](https://www.reddit.com/r/brawlstarsmodding/comments/18tvtpb/code_names_for_brawlers/) for this tutorial on reddit :
-ShotgunGirl = Shelly
+- ShotgunGirl = Shelly
 - Gunslinger = Colt
 - BullDude = Bull
 - RocketGirl = Brock
